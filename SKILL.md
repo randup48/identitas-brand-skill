@@ -55,6 +55,12 @@ logo dari glyph-nya. Setelah semua dipilih:
 - **Kontras**: `node scripts/contrast.mjs "#teks" "#latar"`.
 - Memotret halaman banding: `shot.mjs` milik ui-polish, atau browser apa pun. Hasil kerja di folder sementara, bukan di repo.
 
+## Dasar keputusan
+[dasar.md](reference/dasar.md) mencatat sumber tiap aturan, kekuatan buktinya (**A** standar · **B** riset · **C** panduan ahli · **D** pendapat), dan batasnya.
+- Mengusulkan sesuatu yang mengubah hasil → sebut dasarnya dan tingkatnya. Tingkat D ditawarkan sebagai pilihan, tidak disebut aturan.
+- Keputusan baru yang belum ada di sana → cari sumbernya dulu, termasuk yang membantah. Tidak ketemu → bilang terus terang bahwa itu pendapat.
+- Jangan pernah mengarang sumber, angka, atau kutipan.
+
 ## Referensi
 | File | Isi |
 |---|---|
